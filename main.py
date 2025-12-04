@@ -1,6 +1,11 @@
+import logging
+
 from fastapi import FastAPI, Response, Request, HTTPException
 from pydantic import HttpUrl
 from automation.job_search import OutputFormat, extract_jobs
+
+logging.basicConfig(level=logging.INFO,
+                    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s")
 
 app = FastAPI()
 

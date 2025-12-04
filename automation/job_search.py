@@ -6,9 +6,6 @@ from .job_automation import extract_job
 from .url_transformer import retrieve_job_urls
 from toon import encode
 
-logging.basicConfig(level=logging.INFO,
-                    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s")
-
 class OutputFormat(Enum):
     JSON = "json"
     TOON = "toon"
